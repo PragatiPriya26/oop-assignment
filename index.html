@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OOP — Objectives &amp; Features | Objects · Shapes · Figures</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">CSE · Sheet Set 00–04</div>
+      <h1>Object-Oriented <span>Programming</span></h1>
+      <p class="lead">Objectives and features of OOP, drafted across four sheets — Objects, Shapes, Figures, and Everyday Objects — the way a set of technical drawings builds up a design from principle to structure to behaviour to real-world proof.</p>
+      <div class="titleblock">
+        <div><span>Drawn by</span><b>Pragati</b></div>
+        <div><span>Department</span><b>CSE, Central University of Jharkhand</b></div>
+        <div><span>Subject</span><b>OOP — Objectives &amp; Features</b></div>
+        <div><span>Scale</span><b>Concept : Example — 1:1</b></div>
+      </div>
+    </div>
+    <svg class="drafting" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg">
+      <circle class="draw-line" cx="130" cy="70" r="42"/>
+      <rect class="draw-line d2" x="46" y="150" width="70" height="70"/>
+      <polygon class="draw-line d3" points="200,150 236,220 164,220"/>
+      <line class="dim" x1="88" y1="70" x2="20" y2="70"/>
+      <line class="dim" x1="20" y1="65" x2="20" y2="75"/>
+      <text x="20" y="60">R 42</text>
+      <line class="dim" x1="46" y1="235" x2="116" y2="235"/>
+      <text x="55" y="248">70 × 70</text>
+      <line class="dim" x1="200" y1="150" x2="200" y2="130"/>
+      <text x="176" y="122">FIG. 03</text>
+    </svg>
+  </div>
+</header>
+
+<!-- ================= OBJECTIVES MAP ================= -->
+<section class="sheet" id="objectives-map">
+  <div class="wrap">
+    <div class="sheet-head">
+      <div>
+        <div class="eyebrow">Sheet 00</div>
+        <h2>Objectives Map</h2>
+      </div>
+      <div class="sheet-num">THE FOUR PILLARS, TRACED</div>
+    </div>
+    <p class="sheet-sub">Everything on Sheets 01–04 branches from four core pillars of OOP. Pick a pillar to see every place it surfaces on this page — click a result to jump straight there.</p>
+
+    <div class="map-wrap">
+      <svg class="map-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <line class="spoke" x1="200" y1="200" x2="200" y2="112"/>
+        <line class="spoke" x1="200" y1="200" x2="288" y2="200"/>
+        <line class="spoke" x1="200" y1="200" x2="200" y2="288"/>
+        <line class="spoke" x1="200" y1="200" x2="112" y2="200"/>
+
+        <circle class="hub-circle" cx="200" cy="200" r="34"/>
+        <text class="hub-label" x="200" y="205" text-anchor="middle">OOP</text>
+
+        <circle class="pillar-node enc" data-pillar="encapsulation" cx="200" cy="70" r="42"/>
+        <text class="pillar-label" x="200" y="66" text-anchor="middle">Encap-</text>
+        <text class="pillar-label" x="200" y="78" text-anchor="middle">sulation</text>
+
+        <circle class="pillar-node abs" data-pillar="abstraction" cx="330" cy="200" r="42"/>
+        <text class="pillar-label" x="330" y="204" text-anchor="middle">Abstraction</text>
+
+        <circle class="pillar-node inh" data-pillar="inheritance" cx="200" cy="330" r="42"/>
+        <text class="pillar-label" x="200" y="334" text-anchor="middle">Inheritance</text>
+
+        <circle class="pillar-node poly" data-pillar="polymorphism" cx="70" cy="200" r="42"/>
+        <text class="pillar-label" x="70" y="196" text-anchor="middle">Polymor-</text>
+        <text class="pillar-label" x="70" y="208" text-anchor="middle">phism</text>
+      </svg>
+
+      <div class="map-panel">
+        <div class="map-panel-head" id="mapPanelHead">Encapsulation</div>
+        <div class="map-blurb" id="mapBlurb"></div>
+        <div class="hits-label">Appears in</div>
+        <div class="hits-list" id="hitsList"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OBJECTS ================= -->
+<section class="sheet" id="objects">
+  <div class="wrap">
+    <div class="sheet-head">
+      <div>
+        <div class="eyebrow">Sheet 01</div>
+        <h2>Objects</h2>
+      </div>
+      <div class="sheet-num">FOUNDATIONAL OBJECTIVES</div>
+    </div>
+    <p class="sheet-sub">Every objective of OOP begins at the level of a single object — a capsule holding its own data and behaviour. Tap a capsule to open it.</p>
+
+    <div class="cards" id="objectCards"></div>
+  </div>
+</section>
+
+<!-- ================= SHAPES ================= -->
+<section class="sheet" id="shapes">
+  <div class="wrap">
+    <div class="sheet-head">
+      <div>
+        <div class="eyebrow">Sheet 02</div>
+        <h2>Shapes</h2>
+      </div>
+      <div class="sheet-num">CLASS &amp; INHERITANCE OBJECTIVES</div>
+    </div>
+    <p class="sheet-sub">Shapes model how OOP organises objects into families. A base <b>Shape</b> class is drafted once; <b>Circle</b>, <b>Square</b> and <b>Triangle</b> inherit its blueprint and add only what's new. Click a node in the tree.</p>
+
+    <div class="tree-wrap">
+      <svg class="tree-svg" viewBox="0 0 420 300" id="treeSvg" xmlns="http://www.w3.org/2000/svg">
+        <path class="tree-edge" d="M 210 55 L 90 140"/>
+        <path class="tree-edge" d="M 210 55 L 210 140"/>
+        <path class="tree-edge" d="M 210 55 L 330 140"/>
+
+        <rect class="tree-node active" data-node="shape" x="150" y="20" width="120" height="50" rx="2"/>
+        <text class="tree-label" x="210" y="42" text-anchor="middle">Shape</text>
+        <text class="tree-sub" x="210" y="58" text-anchor="middle">base class</text>
+
+        <rect class="tree-node" data-node="circle" x="30" y="140" width="120" height="50" rx="2"/>
+        <text class="tree-label" x="90" y="162" text-anchor="middle">Circle</text>
+        <text class="tree-sub" x="90" y="178" text-anchor="middle">extends Shape</text>
+
+        <rect class="tree-node" data-node="square" x="150" y="140" width="120" height="50" rx="2"/>
+        <text class="tree-label" x="210" y="162" text-anchor="middle">Square</text>
+        <text class="tree-sub" x="210" y="178" text-anchor="middle">extends Shape</text>
+
+        <rect class="tree-node" data-node="triangle" x="270" y="140" width="120" height="50" rx="2"/>
+        <text class="tree-label" x="330" y="162" text-anchor="middle">Triangle</text>
+        <text class="tree-sub" x="330" y="178" text-anchor="middle">extends Shape</text>
+      </svg>
+
+      <div class="code-panel">
+        <div class="code-panel-head" id="codeHead">Shape.class</div>
+        <pre class="code" id="codeBody"></pre>
+        <div class="code-note" id="codeNote"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FIGURES ================= -->
+<section class="sheet" id="figures">
+  <div class="wrap">
+    <div class="sheet-head">
+      <div>
+        <div class="eyebrow">Sheet 03</div>
+        <h2>Figures</h2>
+      </div>
+      <div class="sheet-num">POLYMORPHISM OBJECTIVES</div>
+    </div>
+    <p class="sheet-sub">Every figure answers the same call — <span style="color:var(--cyan)">figure.area()</span> — yet each computes it differently. That is polymorphism: one interface, many behaviours, resolved at runtime.</p>
+
+    <div class="fig-wrap">
+      <div>
+        <div class="tabs" id="figTabs"></div>
+        <div class="figure-stage"><svg id="figureSvg" viewBox="0 0 200 160"></svg></div>
+        <div class="field-row" id="figInputs"></div>
+      </div>
+
+      <div class="interface-panel">
+        <div class="interface-head">figure.area() — resolved at runtime</div>
+        <div class="interface-body">
+          <div class="call-line"><span class="kw">Figure</span> figure = <span class="kw">new</span> <span id="callName">Circle</span>(...);</div>
+          <div class="call-line">figure.<span class="kw">area()</span>;  <span style="color:var(--muted)">// same call, every figure</span></div>
+          <div class="result">
+            <div class="r-label">Area</div>
+            <div class="r-value" id="areaOut">—</div>
+          </div>
+          <ul class="poly-list">
+            <li><b>Method overriding</b> — each figure supplies its own <code>area()</code> body.</li>
+            <li><b>Dynamic binding</b> — the correct version runs based on the actual figure, decided at runtime.</li>
+            <li><b>Interface consistency</b> — code calling <code>area()</code> doesn't need to know which figure it holds.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EVERYDAY OBJECTS ================= -->
+<section class="sheet" id="analogies">
+  <div class="wrap">
+    <div class="sheet-head">
+      <div>
+        <div class="eyebrow">Sheet 04</div>
+        <h2>Everyday Objects</h2>
+      </div>
+      <div class="sheet-num">CONCEPTS, OFF THE PAGE</div>
+    </div>
+    <p class="sheet-sub">The same four objectives drawn across Sheets 01–03 are already at work in things you use daily. Select an everyday object to see which pillar it's quietly demonstrating.</p>
+
+    <div class="analogy-wrap">
+      <div class="analogy-list" id="analogyList"></div>
+      <div class="analogy-panel" id="analogyPanel"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="stamp">
+      <div><span>Sheet 00</span><b>Objectives Map</b></div>
+      <div><span>Sheet 01</span><b>Objects — Foundations</b></div>
+      <div><span>Sheet 02</span><b>Shapes — Inheritance</b></div>
+      <div><span>Sheet 03</span><b>Figures — Polymorphism</b></div>
+      <div><span>Sheet 04</span><b>Everyday Objects — Analogies</b></div>
+      <div><span>Status</span><b>Assignment draft</b></div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
